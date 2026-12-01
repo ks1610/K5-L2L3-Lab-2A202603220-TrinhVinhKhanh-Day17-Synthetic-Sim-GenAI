@@ -8,9 +8,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 0043cbf5.png](../labels_carla/overlay/0043cbf5.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt nhưng hoàn toàn không thấy hạt mưa rơi hay sương mù. Trong khung hình chỉ có 1 xe buýt nằm ngang đường và 1 người đi bộ băng qua ngay phía trước xe buýt. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh khiến đường quá trống trải; ngoài ra xe buýt không bật đèn pha/đèn định vị vào ban đêm nên trông thiếu tự nhiên.
+- Nhận xét nhãn: Cả bus #1 và person #3 đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa (hoặc điều chỉnh hiệu ứng hạt mưa) để thấy rõ mưa trong khung hình; bổ sung thêm xe con/xe chạy tự do spawn ở khu vực gần camera để đúng với yêu cầu mật độ; bật hệ thống đèn chiếu sáng cho xe buýt khi chạy ở điều kiện chập tối.
 
 ## 02. 097fbf54.png
 
@@ -18,9 +18,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 097fbf54.png](../labels_carla/overlay/097fbf54.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt nhưng không thấy hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước cửa xe. Điểm trông rất không thật là lỗi va chạm vật lý: phần đuôi xe buýt leo lên vỉa hè và đâm xuyên thẳng qua thân và tán một cái cây bên đường. So với kịch bản S-01, ảnh vẫn thiếu xe con phía trước và các xe chạy tự do xung quanh.
+- Nhận xét nhãn: Cả bus #1 và person #3 đều có bounding box và mask bám rất sát vật thể (phần tán cây xuyên qua xe buýt được tách khỏi mask). Không có vật thể nào bị sót nhãn. Tuy nhiên, vì xe buýt bị lỗi xuyên cây phi thực tế, nên cân nhắc lọc bỏ ảnh này khỏi tập huấn luyện chính thức.
+- Cần cải thiện kịch bản: Điều chỉnh lại tọa độ/vị trí spawn xe buýt (hoặc chọn đoạn đường thoáng hơn, tránh lề đường có cây) để không xảy ra lỗi xuyên vật thể; tăng thông số mưa để thấy rõ hạt mưa; bổ sung thêm xe con phía trước và xe chạy tự do gần camera để đảm bảo đúng mật độ của kịch bản S-01.
 
 ## 03. 1351ff43.png
 
@@ -28,9 +28,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1351ff43.png](../labels_carla/overlay/1351ff43.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt phản chiếu ánh đèn đường và có vài vệt mưa rơi rất mờ ở góc dưới bên trái nhưng nhìn chung mưa vẫn chưa rõ. Trong khung hình tại khu vực ngã tư có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất). Điểm thiếu tự nhiên là xe buýt không bật đèn chiếu sáng vào ban đêm. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá vắng.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bổ sung xe con phía trước và các xe chạy tự do gần khu vực camera để đạt đúng mật độ của kịch bản S-01; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối.
 
 ## 04. 1ec8b76a.png
 
@@ -38,9 +38,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1ec8b76a.png](../labels_carla/overlay/1ec8b76a.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt phản chiếu ánh đèn nhưng vẫn chưa thấy rõ hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường, 1 người đi bộ đang bước qua phía trước phần thân sau của xe buýt (gần sát lề đường), và 1 xe con ở phía trước bên phải đang bật đèn pha. Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm, đồng thời phần đuôi xe đỗ sát/chờm nhẹ lên vỉa hè. So với kịch bản S-01, ảnh này đã có thêm xe con phía trước, nhưng mật độ xe chạy tự do xung quanh vẫn còn thưa.
+- Nhận xét nhãn: Cả bus #1 (vis=0.93), person (vis=1.00) và car #16 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể; phần tán cây phía trước góc trên bên trái xe buýt được tách khỏi mask nên độ hiển thị của xe buýt giảm nhẹ xuống 0.93. Tất cả các nhãn đều có độ hiển thị cao và chính xác, nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi trong khung hình; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; bổ sung thêm các xe chạy tự do gần khu vực camera để tăng mật độ giao thông đúng với kịch bản S-01.
 
 ## 05. 2b359456.png
 
@@ -48,9 +48,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 2b359456.png](../labels_carla/overlay/2b359456.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt phản chiếu ánh đèn nhưng vẫn chưa thấy rõ hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm và bánh trước bên phải hơi chờm sát mép vỉa hè gần chậu hoa. So với kịch bản S-01, ảnh vẫn thiếu xe con phía trước và các xe chạy tự do xung quanh nên đường khá vắng. 
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm sát vật thể, độ hiển thị gần như tối đa nên giữ lại để huấn luyện. Tuy nhiên, có một nhãn xe con (khung màu xanh dương) bị che khuất hoàn toàn phía sau gầm xe buýt với diện tích siêu nhỏ (chỉ lộ một vệt mỏng dưới gầm xe), cần lọc bỏ nhãn này vì gần như không thể nhìn thấy bằng mắt thường. Ngoài ra, ở phía xa bên phải (gần chậu hoa) có một xe buýt/xe tải màu đỏ nhưng không thấy được gắn nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; lọc bỏ các nhãn bị che khuất quá mức (visibility quá thấp) và bổ sung thêm xe con phía trước cùng các xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 06. 316d1bd3.png
 
@@ -58,9 +58,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 316d1bd3.png](../labels_carla/overlay/316d1bd3.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng nhẹ nhưng hoàn toàn không thấy hạt mưa rơi hay sương mù. Trong khung hình tại đoạn đường cong có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.98) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bổ sung xe con phía trước và các xe chạy tự do gần khu vực camera để đạt đúng mật độ của kịch bản S-01; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối.
 
 ## 07. 3c3a5540.png
 
@@ -68,9 +68,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 3c3a5540.png](../labels_carla/overlay/3c3a5540.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng phản chiếu ánh đèn nhưng vẫn chưa thấy rõ hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường, 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất), 1 xe con (car #12) ở làn đường bên trái và 1 xe con khác bị khuất phía sau gầm xe buýt (thấy ánh đèn hậu hắt xuống mặt đường). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm và phần đuôi xe hơi chờm nhẹ lên mép vỉa hè bên trái. So với kịch bản S-01, ảnh đã có thêm xe con xung quanh nhưng mật độ giao thông chung vẫn còn thưa.
+- Nhận xét nhãn: Các nhãn bus #1 (vis=0.99), person #3 (vis=1.00) và car #12 (vis=0.94) đều có bounding box và mask ôm rất sát vật thể, độ hiển thị cao nên giữ lại để huấn luyện. Riêng nhãn car #7 (vis=0.18) nằm khuất sau xe buýt, chỉ lộ một phần rất nhỏ dưới gầm xe nên cần lọc bỏ do độ hiển thị quá thấp. Không có vật thể nào trong khung hình bị sót nhãn. 
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; điều chỉnh vị trí đặt xe buýt để không chờm lên vỉa hè và bổ sung thêm xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 08. 40394169.png
 
@@ -78,9 +78,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 40394169.png](../labels_carla/overlay/40394169.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh diễn ra bên trong đường hầm với ánh sáng đèn hầm khá rõ, mặt đường ẩm ướt phản chiếu ánh đèn nhưng không thấy mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang chắn gần hết bề rộng đường hầm, 1 người đi bộ đang băng qua phía trước phần thân sau của xe (không bị che khuất), và 1 xe con bị khuất phía sau gầm xe buýt (thấy ánh đèn hậu đỏ hắt ra bên trái). Điểm thiếu thực tế là xe buýt nằm chắn ngang trong hầm hẹp sát cột và tường, đồng thời không bật đèn chiếu sáng. So với kịch bản S-01, ảnh vẫn thiếu xe con phía trước và các xe chạy tự do xung quanh.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể, độ hiển thị gần như tối đa nên giữ lại để huấn luyện. Riêng nhãn car (vis=0.03) nằm khuất sau gầm xe buýt, chỉ lộ một vệt siêu nhỏ dưới gầm bên trái nên cần lọc bỏ vì độ hiển thị quá thấp. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Loại trừ các vị trí đường hầm hẹp khi chọn điểm spawn kịch bản xe buýt chắn ngang đường; tăng thông số mưa ở các cảnh ngoài trời để thấy rõ hạt mưa; bật hệ thống đèn cho xe buýt và bổ sung thêm xe con phía trước cùng các xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 09. 4cdef839.png
 
@@ -88,9 +88,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 4cdef839.png](../labels_carla/overlay/4cdef839.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng phản chiếu ánh đèn nhưng vẫn không thấy hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước đầu xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm và phần đầu xe đỗ sát/hơi chờm lên mép vỉa hè bên phải. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa (hiện tại là 42) để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; điều chỉnh vị trí đặt xe buýt để không chờm lên vỉa hè và bổ sung thêm xe con phía trước cùng các xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 10. 506e3c94.png
 
@@ -98,9 +98,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 506e3c94.png](../labels_carla/overlay/506e3c94.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng nhẹ nhưng hoàn toàn không thấy hạt mưa rơi hay sương mù. Trong khung hình tại đoạn đường cong có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua phía trước phần thân sau của xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm và phần đầu xe đỗ sát mép đường/bãi cỏ bên phải. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.98) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản:Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; bổ sung xe con phía trước và các xe chạy tự do gần khu vực camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 11. 5b7d2bfe.png
 
@@ -108,9 +108,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 5b7d2bfe.png](../labels_carla/overlay/5b7d2bfe.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng phản chiếu ánh đèn tạo cảm giác ẩm ướt nhưng hoàn toàn không thấy hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; bổ sung xe con phía trước và các xe chạy tự do gần khu vực camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 12. 6274601d.png
 
@@ -118,9 +118,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 6274601d.png](../labels_carla/overlay/6274601d.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng nhẹ nhưng hoàn toàn không thấy hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước phần bánh sau của xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm. So với kịch bản S-01, ảnh vẫn thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.98) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa (hiện tại là 42) để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; bổ sung xe con phía trước và các xe chạy tự do gần khu vực camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 13. 659549ba.png
 
@@ -128,9 +128,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 659549ba.png](../labels_carla/overlay/659549ba.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường ẩm ướt phản chiếu ánh đèn nhưng vẫn không thấy rõ hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường (đã bật đèn pha chiếu sáng vào bức tường bên phải), 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất) và xe con bị khuất phía sau đuôi xe buýt bên trái. Điểm thiếu thực tế là xe buýt đỗ sát bức tường lớn bên phải, chắn ngang hoàn toàn lòng đường. So với kịch bản S-01, ảnh vẫn thiếu xe con phía trước và mật độ xe chạy tự do xung quanh còn quá thưa.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể, độ hiển thị gần như tối đa nên giữ lại để huấn luyện. Phía sau xe buýt có hai nhãn xe con màu xanh dương bị che khuất nhiều: một nhãn chỉ lộ phần nhỏ góc xe bên trái đuôi xe buýt và một nhãn chỉ lộ vệt siêu nhỏ dưới gầm xe, nên lọc bỏ các nhãn có độ hiển thị quá thấp này. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa (hiện tại là 42) để thấy rõ hạt mưa rơi; điều chỉnh vị trí spawn xe buýt tránh các đoạn đường hẹp sát tường chắn; bổ sung thêm xe con phía trước và các xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 14. 6b3f55f3.png
 
@@ -138,9 +138,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 6b3f55f3.png](../labels_carla/overlay/6b3f55f3.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng nhẹ nhưng vẫn không thấy rõ hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường, 1 người đi bộ đang băng qua ngay phía trước thân xe (không bị che khuất) và 1 xe con màu đỏ (car #14) ở phía trước bên phải đang bật đèn pha. Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm và phần đuôi xe đỗ sát mép vỉa hè bên trái. So với kịch bản S-01, ảnh đã có xe con phía trước nhưng mật độ xe chạy tự do xung quanh vẫn còn thưa.
+- Nhận xét nhãn: Cả bus #1 (vis=0.99), person #3 (vis=1.00) và car #14 (vis=0.97) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị cao nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; bổ sung thêm các xe chạy tự do gần khu vực camera để tăng mật độ giao thông đúng với kịch bản S-01.
 
 ## 15. 72f550e0.png
 
@@ -148,9 +148,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 72f550e0.png](../labels_carla/overlay/72f550e0.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: Bối cảnh trời tối, mặt đường có độ bóng phản chiếu ánh đèn nhưng vẫn không thấy hạt mưa rơi hay sương mù. Trong khung hình có 1 xe buýt nằm ngang đường và 1 người đi bộ đang băng qua ngay phía trước phần đầu xe (không bị che khuất). Điểm chưa thật là xe buýt không bật đèn chiếu sáng vào ban đêm, phần đuôi xe hơi chờm lên mép vỉa hè bên trái và đầu xe đỗ khá sát bức tường bên phải. So với kịch bản S-01, ảnh thiếu hẳn xe con phía trước và các xe chạy tự do xung quanh nên đường quá trống trải.
+- Nhận xét nhãn: Cả bus #1 (vis=0.98) và person #3 (vis=1.00) đều có bounding box và mask ôm rất sát vật thể (bao gồm cả gương chiếu hậu xe buýt), độ hiển thị gần như tối đa nên giữ lại toàn bộ để huấn luyện. Không có vật thể nào trong khung hình bị sót nhãn.
+- Cần cải thiện kịch bản: Tăng thông số mưa để thấy rõ hạt mưa rơi; bật hệ thống đèn cho xe buýt khi mô phỏng điều kiện chập tối; điều chỉnh vị trí đặt xe buýt để không chờm lên vỉa hè và bổ sung thêm xe con phía trước cùng các xe chạy tự do gần camera để đạt đúng mật độ của kịch bản S-01.
 
 ## 16. 8a6f0943.png
 
